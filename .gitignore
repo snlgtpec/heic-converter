@@ -1,0 +1,25 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.mypy_cache/
+
+# exe の作成でできるもの（exe は Releases で配る）
+build/
+dist/
+
+# 変換途中のファイル
+*.converting
+
+# 動作確認に使った写真を誤って公開しないため（位置情報を含むことがある）
+*.heic
+*.heif
+*.HEIC
+*.HEIF
+
+# エディターと OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

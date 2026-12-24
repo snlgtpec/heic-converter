@@ -1,0 +1,2 @@
+# 改行は、どの環境でも LF に揃える
+* text=auto eol=lf
